@@ -37,6 +37,6 @@ test("Verificar faltas", function(){
 })
 
 test("Verificar Login", function(){
-    const loginCorreto = funcoesEscola.verificarUsuarioLogado("admin");
-    expect(loginCorreto).toBe("admin")
+    const loginCorreto = funcoesEscola.verificarUsuarioLogado('admin');
+    expect(loginCorreto).toBe(true)
 })
